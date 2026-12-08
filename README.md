@@ -1,1 +1,1 @@
-jesikamay-10-informasikelas-mancariilmukomputer.
+informasi tambahan
